@@ -1,0 +1,10 @@
+Copyright (c) 2026 Ak҉r0nyx (https://github.com/adammohvmed-blip)
+All rights reserved.
+
+This source code and documentation are published for viewing only.
+No permission is granted to copy, modify, merge, publish, distribute,
+sublicense, sell or otherwise use any part of this work, in source or binary
+form, without prior written permission from the copyright holder.
+
+Note: viewing and forking this repository on GitHub is permitted by GitHub's
+Terms of Service. That permission comes from GitHub, not from this license.
