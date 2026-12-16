@@ -1,6 +1,6 @@
 /*
  * EMO Robot v10 (ESP32-C3) firmware
- * Copyright (c) 2026 Ak҉r0nyx (github.com/adammohvmed-blip)
+ * Copyright (c) 2026 Ak҉r0nyx (github.com/adammohvmed)
  * Licensed under CC BY-NC-ND 4.0 — https://creativecommons.org/licenses/by-nc-nd/4.0/
  * Credit required. No commercial use. No distribution of modified versions.
  */
@@ -812,5 +812,5 @@ void loop() {
 
 // ╔══════════════════════════════════════════════╗
 // ║                  Ak҉r0nyx                    ║
-// ║        github.com/adammohvmed-blip           ║
+// ║        github.com/adammohvmed           ║
 // ╚══════════════════════════════════════════════╝

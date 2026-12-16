@@ -12,7 +12,7 @@
 
 </div>
 
-> Built solo by **Ak҉r0nyx** ([@adammohvmed-blip](https://github.com/adammohvmed-blip)).
+> Built solo by **Ak҉r0nyx** ([@adammohvmed](https://github.com/adammohvmed)).
 
 ## ✨ Features
 
@@ -118,7 +118,7 @@ The dashboard UI is a bit ahead of the firmware in this version:
 - ❌ You may **not** distribute modified versions.
 - ❌ You may **not** present it as your own work.
 
-For permission outside these terms, open an issue or contact [@adammohvmed-blip](https://github.com/adammohvmed-blip).
+For permission outside these terms, open an issue or contact [@adammohvmed](https://github.com/adammohvmed).
 
 > The [`licenses/`](licenses/) folder holds other license texts (MIT, BSD-3-Clause, Apache-2.0, GPL-3.0, MPL-2.0, All-Rights-Reserved) for reference only. **They are not active** — the root `LICENSE` is the one that applies.
 
